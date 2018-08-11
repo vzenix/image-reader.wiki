@@ -12,6 +12,10 @@ Plugin for Firefox and Chrome for view all images of a loaded page.
 
 Only press the top icon in your browser and the image viewer will be open.
 
+![Icon](https://raw.githubusercontent.com/vzenix/image-reader/master/images/firefox/icon.png)
+
 You can control it with the button or can use your keyborard (directional keys)
 
 Press "ESC" to close.
+
+It's doesn't work in mozilla addon website.
