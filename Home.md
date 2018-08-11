@@ -1,4 +1,3 @@
-![Logo](https://raw.githubusercontent.com/vzenix/image-reader/master/icons/logo-128.png)
 
 # Image reader addon
 
