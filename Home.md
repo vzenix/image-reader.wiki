@@ -18,4 +18,4 @@ You can control it with the button or can use your keyborard (directional keys)
 
 Press "ESC" to close.
 
-It's doesn't work in mozilla addon website.
+It doesn't work in mozilla addon website.
