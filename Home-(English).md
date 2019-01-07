@@ -18,4 +18,6 @@ You can control it with the button or can use your keyborard (directional keys)
 
 Press "ESC" to close.
 
+The 9-point button at the bottom right will allow you to open a quick selection in gallery mode.
+
 It doesn't work in mozilla addon website.
