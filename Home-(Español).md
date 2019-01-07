@@ -19,5 +19,3 @@ Podrás controlar la galería con los botones direccionales de la parte inferior
 Pulsa "ESC" para cerrar o el botón con forma de "X" situado en la parte superior derecha.
 
 El botón con 9 puntos situado en la parte inferior derecha permitirá abrir una selección rápida en modo galería.
-
-It doesn't work in mozilla addon website.
